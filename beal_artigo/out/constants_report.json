@@ -1,0 +1,18 @@
+{
+  "version": "0.1",
+  "timestamp": "2025-11-02T02:08:42.512855+00:00",
+  "sources": {
+    "archimedean": "Matveev 2000 / Baker\u2013W\u00fcstholz",
+    "padic": "Yu 1999",
+    "S_units": "Evertse\u2013Gy\u0151ry\u2013Stewart\u2013Tijdeman 1988; ESS 2002"
+  },
+  "parameters": {
+    "t_linear_forms": 3,
+    "degree_D": 1,
+    "archimedean_bound_C": 1000000.0,
+    "padic_bound_Cp": 100000.0,
+    "S_units_c0": 50.0,
+    "S_units_CS": 10.0
+  },
+  "notes": "Valores s\u00e3o placeholders conservadores; substitua por dedu\u00e7\u00f5es audit\u00e1veis."
+}
