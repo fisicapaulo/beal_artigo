@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.cache/
+dist/
+build/
+
+# LaTeX
+tex/*.aux
+tex/*.bbl
+tex/*.bcf
+tex/*.blg
+tex/*.log
+tex/*.out
+tex/*.run.xml
+tex/*.toc
+tex/*.synctex.gz
+tex/*.lot
+tex/*.lof
+tex/*.fdb_latexmk
+tex/*.fls
+tex/build/
+
+# Outputs
+out/*.json
+out/*.csv
+
+# Zips e temporários
+*.zip
+*.tmp
+*.bak
+
+# IDE/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+"@
+
+Depois me diga quando rodar para fazermos o commit desse .gitignore.
